@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+
+    <!-- Fondo circular azul claro -->
+    <path
+        android:fillColor="#DDEAF8"
+        android:pathData="M64,0 A64,64 0 1,0 64.01,0 Z" />
+
+    <!-- Cabeza: círculo centrado en (64,44) radio 20 -->
+    <path
+        android:fillColor="#7DA4CC"
+        android:pathData="M44,44 A20,20 0 1,0 84,44 A20,20 0 1,0 44,44 Z" />
+
+    <!-- Hombros / cuerpo: arco amplio que simula busto -->
+    <path
+        android:fillColor="#7DA4CC"
+        android:pathData="M18,112 C18,82 38,68 64,68 C90,68 110,82 110,112 Z" />
+
+</vector>

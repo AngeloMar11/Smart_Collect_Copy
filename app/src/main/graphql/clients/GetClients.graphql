@@ -1,0 +1,15 @@
+query GetClients {
+  clientspayment(
+    where: { active: { _eq: true } }
+    order_by: [{ name: asc }]
+  ) {
+    id
+    name
+    tax_id
+    contact
+    phone
+    image_url
+    currencies
+    active
+  }
+}

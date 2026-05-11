@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Márgenes generales -->
+    <dimen name="margin_xs">4dp</dimen>
+    <dimen name="margin_sm">8dp</dimen>
+    <dimen name="margin_md">16dp</dimen>
+    <dimen name="margin_lg">24dp</dimen>
+    <dimen name="margin_xl">32dp</dimen>
+    <dimen name="margin_xxl">48dp</dimen>
+
+    <!-- Paddings -->
+    <dimen name="padding_sm">8dp</dimen>
+    <dimen name="padding_md">16dp</dimen>
+    <dimen name="padding_lg">24dp</dimen>
+    <dimen name="padding_xl">32dp</dimen>
+    <dimen name="padding_xxl">40dp</dimen>
+
+    <!-- Login Screen -->
+    <dimen name="login_horizontal_padding">32dp</dimen>
+    <dimen name="login_logo_size">72dp</dimen>
+    <dimen name="login_logo_icon_size">36dp</dimen>
+    <dimen name="login_logo_corner_radius">16dp</dimen>
+    <dimen name="login_title_size">28sp</dimen>
+    <dimen name="login_subtitle_size">16sp</dimen>
+    <dimen name="login_label_size">14sp</dimen>
+    <dimen name="login_input_size">16sp</dimen>
+    <dimen name="login_forgot_size">14sp</dimen>
+    <dimen name="login_button_height">56dp</dimen>
+    <dimen name="login_button_corner_radius">12dp</dimen>
+    <dimen name="login_button_text_size">16sp</dimen>
+    <dimen name="login_version_size">13sp</dimen>
+    <dimen name="login_logo_margin_top">80dp</dimen>
+    <dimen name="login_title_margin_top">20dp</dimen>
+    <dimen name="login_subtitle_margin_top">4dp</dimen>
+    <dimen name="login_field_margin_top">28dp</dimen>
+    <dimen name="login_password_margin_top">12dp</dimen>
+    <dimen name="login_forgot_margin_top">12dp</dimen>
+    <dimen name="login_button_margin_top">32dp</dimen>
+    <dimen name="login_version_margin_top">20dp</dimen>
+    <dimen name="login_input_corner_radius">12dp</dimen>
+
+    <!-- Tipografía general -->
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_subtitle">16sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <dimen name="text_size_headline">24sp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_margin_horizontal">12dp</dimen>
+    <dimen name="card_margin_vertical">4dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+
+    <!-- Dashboard Header -->
+    <dimen name="dashboard_header_padding_horizontal">20dp</dimen>
+    <dimen name="dashboard_header_padding_vertical">16dp</dimen>
+    <dimen name="dashboard_header_logo_size">44dp</dimen>
+    <dimen name="dashboard_header_logo_icon_size">22dp</dimen>
+    <dimen name="dashboard_header_logo_corner">12dp</dimen>
+    <dimen name="dashboard_header_title_size">20sp</dimen>
+    <dimen name="dashboard_header_subtitle_size">11sp</dimen>
+    <dimen name="dashboard_avatar_size">36dp</dimen>
+
+    <!-- Dashboard Summary Card -->
+    <dimen name="dashboard_summary_corner">16dp</dimen>
+    <dimen name="dashboard_summary_padding">20dp</dimen>
+    <dimen name="dashboard_summary_label_size">11sp</dimen>
+    <dimen name="dashboard_summary_value_size">26sp</dimen>
+    <dimen name="dashboard_summary_recaudado_size">20sp</dimen>
+    <dimen name="dashboard_summary_completado_size">13sp</dimen>
+    <dimen name="dashboard_summary_progress_height">8dp</dimen>
+    <dimen name="dashboard_summary_progress_radius">4dp</dimen>
+
+    <!-- Dashboard Section -->
+    <dimen name="dashboard_section_title_size">20sp</dimen>
+    <dimen name="dashboard_section_link_size">14sp</dimen>
+    <dimen name="dashboard_content_padding">16dp</dimen>
+
+    <!-- Actividad Item -->
+    <dimen name="actividad_card_corner">16dp</dimen>
+    <dimen name="actividad_card_padding">16dp</dimen>
+    <dimen name="actividad_card_margin_vertical">6dp</dimen>
+    <dimen name="actividad_icon_size">48dp</dimen>
+    <dimen name="actividad_icon_inner_size">24dp</dimen>
+    <dimen name="actividad_icon_corner">12dp</dimen>
+    <dimen name="actividad_nombre_size">15sp</dimen>
+    <dimen name="actividad_detalle_size">13sp</dimen>
+    <dimen name="actividad_monto_size">16sp</dimen>
+    <dimen name="actividad_badge_padding_h">12dp</dimen>
+    <dimen name="actividad_badge_padding_v">4dp</dimen>
+    <dimen name="actividad_badge_text_size">11sp</dimen>
+    <dimen name="actividad_badge_corner">8dp</dimen>
+
+    <!-- Ficha Cliente -->
+    <dimen name="ficha_tab_height">48dp</dimen>
+    <dimen name="ficha_toggle_height">40dp</dimen>
+    <dimen name="ficha_toggle_corner">8dp</dimen>
+    <dimen name="ficha_grid_spacing">16dp</dimen>
+    <dimen name="ficha_icon_margin">8dp</dimen>
+    <dimen name="ficha_section_title_margin">24dp</dimen>
+    <dimen name="cobranza_icon_bg_size">40dp</dimen>
+    <dimen name="cobranza_icon_size">20dp</dimen>
+    <dimen name="cobranza_item_radius">12dp</dimen>
+    <dimen name="cobranza_item_padding">16dp</dimen>
+
+    <!-- Bottom Navigation -->
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="bottom_nav_icon_size">24dp</dimen>
+    <dimen name="bottom_nav_text_size">10sp</dimen>
+</resources>

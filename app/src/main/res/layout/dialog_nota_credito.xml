@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="24dp"
+    app:cardBackgroundColor="@color/ficha_card_bg"
+    app:cardCornerRadius="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/pago_facturas_nc_title"
+            android:textColor="@color/ficha_value_text"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgOpciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 5% -->
+            <RadioButton
+                android:id="@+id/rb5"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_bottom_sheet"
+                android:backgroundTint="@color/ficha_input_bg"
+                android:buttonTint="@color/ficha_tab_selected"
+                android:layoutDirection="rtl"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="@string/pago_facturas_nc_5"
+                android:textColor="@color/ficha_value_text"
+                android:textSize="16sp" />
+
+            <!-- 10% -->
+            <RadioButton
+                android:id="@+id/rb10"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_bottom_sheet"
+                android:backgroundTint="@color/ficha_input_bg"
+                android:buttonTint="@color/ficha_tab_selected"
+                android:layoutDirection="rtl"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="@string/pago_facturas_nc_10"
+                android:textColor="@color/ficha_tab_selected"
+                android:textSize="16sp" />
+
+            <!-- 15% -->
+            <RadioButton
+                android:id="@+id/rb15"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="24dp"
+                android:background="@drawable/bg_bottom_sheet"
+                android:backgroundTint="@color/ficha_input_bg"
+                android:buttonTint="@color/ficha_tab_selected"
+                android:layoutDirection="rtl"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="@string/pago_facturas_nc_15"
+                android:textColor="@color/ficha_value_text"
+                android:textSize="16sp" />
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCancelarNC"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@color/ficha_btn_cancel_bg"
+                android:text="@string/pago_facturas_btn_cancelar"
+                android:textColor="@color/ficha_btn_cancel_text"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAceptarNC"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="@string/pago_facturas_nc_aceptar"
+                android:textColor="@android:color/white"
+                app:backgroundTint="@color/ficha_tab_selected"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

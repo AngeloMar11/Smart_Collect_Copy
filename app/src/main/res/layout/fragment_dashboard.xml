@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.dashboard.DashboardFragment">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ===== HEADER OSCURO ===== -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/headerContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:paddingTop="36dp"
+                android:paddingBottom="24dp">
+
+                <!-- Logo SmartCollect -->
+                <ImageView
+                    android:id="@+id/ivHeaderLogo"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:contentDescription="@string/app_name"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_smartcollect_logo"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Nombre empresa -->
+                <TextView
+                    android:id="@+id/tvCompanyName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="@string/dashboard_company_name"
+                    android:textColor="@color/dashboard_header_text"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/tvCompanySlogan"
+                    app:layout_constraintEnd_toStartOf="@id/ivThemeToggle"
+                    app:layout_constraintStart_toEndOf="@id/ivHeaderLogo"
+                    app:layout_constraintTop_toTopOf="@id/ivHeaderLogo"
+                    app:layout_constraintVertical_chainStyle="packed" />
+
+                <!-- Slogan -->
+                <TextView
+                    android:id="@+id/tvCompanySlogan"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginTop="2dp"
+                    android:letterSpacing="0.05"
+                    android:text="@string/dashboard_company_slogan"
+                    android:textAllCaps="true"
+                    android:textColor="@color/dashboard_header_subtitle"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="@id/ivHeaderLogo"
+                    app:layout_constraintEnd_toStartOf="@id/ivThemeToggle"
+                    app:layout_constraintStart_toEndOf="@id/ivHeaderLogo"
+                    app:layout_constraintTop_toBottomOf="@id/tvCompanyName" />
+
+                <!-- Botón cambiar tema (sol/luna) -->
+                <ImageView
+                    android:id="@+id/ivThemeToggle"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Cambiar tema"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_sun"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/ivAvatar"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Avatar circular -->
+                <ImageView
+                    android:id="@+id/ivAvatar"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_avatar_circle"
+                    android:contentDescription="@string/dashboard_profile_desc"
+                    android:padding="0dp"
+                    android:clipToOutline="true"
+                    android:src="@drawable/ic_persona"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- ===== SECCIÓN: Mis actividades de hoy ===== -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="16dp">
+
+                <TextView
+                    android:id="@+id/tvSectionTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="@string/dashboard_section_title"
+                    android:textColor="@color/dashboard_section_title"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/tvVerHistorial"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvVerHistorial"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/dashboard_ver_historial"
+                    android:textColor="@color/dashboard_link_color"
+                    android:textSize="13sp"
+                    app:layout_constraintBaseline_toBaselineOf="@id/tvSectionTitle"
+                    app:layout_constraintEnd_toEndOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- ===== CARD RESUMEN ===== -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cvResumen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginBottom="8dp"
+                app:cardBackgroundColor="@color/dashboard_card_bg"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="1dp"
+                app:strokeColor="@color/card_stroke"
+                app:strokeWidth="1dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="20dp">
+
+                    <!-- Fila: Labels META DEL DÍA / RECAUDADO -->
+                    <TextView
+                        android:id="@+id/tvMetaLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:letterSpacing="0.08"
+                        android:text="@string/dashboard_meta_label"
+                        android:textAllCaps="true"
+                        android:textColor="@color/dashboard_meta_label"
+                        android:textSize="10sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/tvRecaudadoLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:letterSpacing="0.08"
+                        android:text="@string/dashboard_recaudado_label"
+                        android:textAllCaps="true"
+                        android:textColor="@color/dashboard_meta_label"
+                        android:textSize="10sp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <!-- Valor Meta -->
+                    <TextView
+                        android:id="@+id/tvMetaValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="sans-serif-bold"
+                        android:textColor="@color/dashboard_meta_value"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/tvMetaLabel"
+                        tools:text="$15,400.00" />
+
+                    <!-- Valor Recaudado -->
+                    <TextView
+                        android:id="@+id/tvRecaudadoValue"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="sans-serif-bold"
+                        android:textColor="@color/dashboard_recaudado_value"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        app:layout_constraintBaseline_toBaselineOf="@id/tvMetaValue"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:text="$8,550.00" />
+
+                    <!-- % Completado -->
+                    <TextView
+                        android:id="@+id/tvCompletado"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:fontFamily="sans-serif-bold"
+                        android:textColor="@color/dashboard_completado_text"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/tvMetaValue"
+                        tools:text="55% Completado" />
+
+                    <!-- Faltan -->
+                    <TextView
+                        android:id="@+id/tvFaltan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:textColor="@color/dashboard_faltan_text"
+                        android:textSize="13sp"
+                        app:layout_constraintBaseline_toBaselineOf="@id/tvCompletado"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        tools:text="Faltan $6,850.00" />
+
+                    <!-- Barra de progreso -->
+                    <com.google.android.material.progressindicator.LinearProgressIndicator
+                        android:id="@+id/viewProgressIndicator"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        app:trackThickness="8dp"
+                        app:trackCornerRadius="4dp"
+                        app:indicatorColor="@color/dashboard_progress_indicator"
+                        app:trackColor="@color/dashboard_progress_track"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/tvCompletado"
+                        tools:progress="55" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== LISTA DE ACTIVIDADES ===== -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvActividades"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="24dp"
+                tools:listitem="@layout/item_actividad" />
+
+            <!-- Empty State -->
+            <TextView
+                android:id="@+id/tvEmptyActividades"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="48dp"
+                android:paddingBottom="48dp"
+                android:text="@string/dashboard_empty_activities"
+                android:textColor="@color/on_surface_variant"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+            <!-- ProgressBar -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="48dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

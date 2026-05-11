@@ -1,0 +1,107 @@
+# PLACEHOLDER — Reemplazar con el schema real descargado de Hasura UAT:
+#
+#   npx apollo schema:download \
+#     --endpoint=https://hasura-uat.lmtnavitrans.com.co/v1/graphql \
+#     --header="x-hasura-admin-secret: <SECRET>" \
+#     schema.graphqls
+#
+# Este placeholder define los escalares y tipos mínimos para que Apollo compile.
+# Los nombres de campos deben validarse contra el schema real de Hasura.
+
+# ─── Escalares de Hasura ──────────────────────────────────────────────────────
+scalar uuid
+scalar numeric
+scalar timestamptz
+
+# ─── Enums ───────────────────────────────────────────────────────────────────
+enum order_by {
+  asc
+  desc
+}
+
+# ─── Tipos de entidad ─────────────────────────────────────────────────────────
+type payments {
+  id: uuid!
+  userId: String
+  clientId: String
+  clientName: String
+  amount: numeric
+  currency: String
+  status: String
+  method: String
+  createdAt: timestamptz
+  paidAt: timestamptz
+}
+
+# ─── Inputs de filtro ─────────────────────────────────────────────────────────
+input String_comparison_exp {
+  _eq: String
+}
+
+input payments_bool_exp {
+  userId: String_comparison_exp
+  status: String_comparison_exp
+}
+
+input payments_order_by {
+  createdAt: order_by
+}
+
+# ─── Inputs de mutación ───────────────────────────────────────────────────────
+input payments_pk_columns_input {
+  id: uuid!
+}
+
+input payments_set_input {
+  status: String
+  amount: numeric
+  method: String
+  paidAt: timestamptz
+}
+
+# ─── Tipo ClientsPayment (PascalCase para Apollo — campo de query sigue siendo clientspayment) ──
+type ClientsPayment {
+  id: uuid!
+  name: String!
+  tax_id: String!
+  contact: String!
+  phone: String!
+  image_url: String!
+  currencies: String!
+  active: Boolean!
+  created_at: numeric
+}
+
+input Boolean_comparison_exp {
+  _eq: Boolean
+}
+
+input clientspayment_bool_exp {
+  active: Boolean_comparison_exp
+  name: String_comparison_exp
+}
+
+input clientspayment_order_by {
+  name: order_by
+}
+
+# ─── Query root ───────────────────────────────────────────────────────────────
+type Query {
+  payments(
+    where: payments_bool_exp
+    order_by: [payments_order_by!]
+  ): [payments]
+
+  clientspayment(
+    where: clientspayment_bool_exp
+    order_by: [clientspayment_order_by!]
+  ): [ClientsPayment]
+}
+
+# ─── Mutation root ────────────────────────────────────────────────────────────
+type Mutation {
+  update_payments_by_pk(
+    pk_columns: payments_pk_columns_input!
+    _set: payments_set_input
+  ): payments
+}

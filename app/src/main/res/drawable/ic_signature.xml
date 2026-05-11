@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="60dp"
+    android:viewportWidth="200"
+    android:viewportHeight="60">
+    <!-- Simplified abstract signature path -->
+    <path
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 40 40 
+                          C 45 40, 48 35, 48 30
+                          C 48 45, 55 45, 65 40
+                          C 85 30, 95 20, 105 15
+                          C 115 10, 105 25, 105 30
+                          C 105 50, 125 35, 140 30
+                          C 155 25, 175 35, 185 35"/>
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/ficha_toggle_bg" />
+    <corners android:radius="@dimen/ficha_toggle_corner" />
+</shape>

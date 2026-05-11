@@ -1,0 +1,20 @@
+query GetPendingPayments($userId: String!) {
+  payments(
+    where: {
+      userId: { _eq: $userId }
+      status: { _eq: "pending" }
+    }
+    order_by: { createdAt: asc }
+  ) {
+    id
+    userId
+    clientId
+    clientName
+    amount
+    currency
+    status
+    method
+    createdAt
+    paidAt
+  }
+}

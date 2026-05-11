@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_tareas"
+        android:icon="@drawable/ic_nav_tareas"
+        android:title="@string/nav_tareas" />
+
+    <item
+        android:id="@+id/nav_clientes"
+        android:icon="@drawable/ic_nav_clientes"
+        android:title="@string/nav_clientes" />
+
+    <item
+        android:id="@+id/nav_impresiones"
+        android:icon="@drawable/ic_nav_impresiones"
+        android:title="@string/nav_impresiones" />
+
+    <item
+        android:id="@+id/nav_pagares"
+        android:icon="@drawable/ic_nav_pagares"
+        android:title="@string/nav_pagares" />
+
+    <item
+        android:id="@+id/nav_jmc_cobros"
+        android:icon="@drawable/ic_nav_jmc_cobros"
+        android:title="@string/nav_jmc_cobros"
+        android:visible="false" />
+
+</menu>

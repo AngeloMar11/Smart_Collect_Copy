@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- =============================================================
+         DARK THEME COLORS (used when user toggles to dark mode)
+         ============================================================= -->
+
+    <!-- Colores primarios (Se mantiene el color de marca) -->
+    <color name="primary">#FF1A56DB</color>
+    <color name="primary_dark">#FF1346B8</color>
+    <color name="primary_light">#FF3B82F6</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Colores secundarios -->
+    <color name="secondary">#FF00897B</color>
+    <color name="secondary_dark">#FF00695C</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Colores de superficie (DARK) -->
+    <color name="surface">#1E1E1E</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="on_surface_variant">#9E9E9E</color>
+
+    <!-- Colores de fondo (DARK) -->
+    <color name="background">#121212</color>
+    <color name="on_background">#FFFFFF</color>
+
+    <!-- Estado de error -->
+    <color name="error">#CF6679</color>
+    <color name="on_error">#000000</color>
+
+    <!-- Login -->
+    <color name="login_status_bar_color">#121212</color>
+    <color name="login_logo_background">#16213E</color>
+    <color name="login_logo_icon">#FF1A56DB</color>
+    <color name="login_title_color">#FFFFFF</color>
+    <color name="login_subtitle_color">#FF1A56DB</color>
+    <color name="login_label_color">#E0E0E0</color>
+    <color name="login_hint_color">#9E9E9E</color>
+    <color name="login_input_stroke">#333333</color>
+    <color name="login_input_stroke_focused">#FF1A56DB</color>
+    <color name="login_forgot_color">#FF3B82F6</color>
+    <color name="login_button_color">#FF1A56DB</color>
+    <color name="login_button_text">#FFFFFF</color>
+    <color name="login_version_color">#9E9E9E</color>
+    <color name="login_input_background">#1E1E1E</color>
+    <color name="login_field_bg">#2C2C2E</color>
+    <color name="login_card_bg">#1E1E1E</color>
+
+    <!-- Dashboard -->
+    <color name="dashboard_background">#121212</color>
+    <color name="dashboard_header_bg">#121212</color>
+    <color name="dashboard_header_text">#FFFFFF</color>
+    <color name="dashboard_header_subtitle">#9E9E9E</color>
+    <color name="dashboard_section_title">#E0E0E0</color>
+    <color name="dashboard_link_color">#FF3B82F6</color>
+    <color name="dashboard_card_bg">#1E1E1E</color>
+    <color name="dashboard_meta_label">#9E9E9E</color>
+    <color name="dashboard_meta_value">#E0E0E0</color>
+    <color name="dashboard_recaudado_value">#FF3B82F6</color>
+    <color name="dashboard_completado_text">#FF3B82F6</color>
+    <color name="dashboard_faltan_text">#9E9E9E</color>
+    <color name="dashboard_progress_track">#333333</color>
+    <color name="dashboard_progress_indicator">#FF1A56DB</color>
+
+    <!-- Actividad Card -->
+    <color name="dashboard_avatar_bg">#16213E</color>
+    <color name="actividad_icon_bg">#16213E</color>
+    <color name="actividad_icon_tint">#FF3B82F6</color>
+    <color name="actividad_nombre_color">#E0E0E0</color>
+    <color name="actividad_detalle_color">#9E9E9E</color>
+    <color name="actividad_monto_color">#FF3B82F6</color>
+    <color name="actividad_badge_pendiente_bg">#3E2723</color>
+    <color name="actividad_badge_pendiente_text">#FFB74D</color>
+    <color name="actividad_badge_completado_bg">#1B5E20</color>
+    <color name="actividad_badge_completado_text">#81C784</color>
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_selected">#FF3B82F6</color>
+    <color name="bottom_nav_unselected">#9E9E9E</color>
+    <color name="bottom_nav_bg">#1E1E1E</color>
+
+    <!-- Clientes -->
+    <color name="clientes_search_bg">#1E1E1E</color>
+    <color name="clientes_search_hint">#9E9E9E</color>
+    <color name="clientes_badge_active">#FF3B82F6</color>
+    <color name="clientes_card_bg">#1E1E1E</color>
+    <color name="clientes_nit_color">#9E9E9E</color>
+    <color name="clientes_contact_color">#9E9E9E</color>
+    <color name="clientes_btn_ver_bg">#FF1A56DB</color>
+    <color name="clientes_btn_ver_text">#FFFFFF</color>
+    <color name="clientes_btn_phone_bg">#16213E</color>
+    <color name="clientes_btn_phone_icon">#FF3B82F6</color>
+
+    <!-- Ficha Cliente -->
+    <color name="ficha_bg">#121212</color>
+    <color name="ficha_card_bg">#1E1E1E</color>
+    <color name="ficha_tab_unselected">#9E9E9E</color>
+    <color name="ficha_tab_selected">#FF3B82F6</color>
+    <color name="ficha_toggle_bg">#121212</color>
+    <color name="ficha_toggle_selected_bg">#1E1E1E</color>
+    <color name="ficha_toggle_text">#FF3B82F6</color>
+    <color name="ficha_toggle_unselected_text">#9E9E9E</color>
+    <color name="ficha_label_text">#9E9E9E</color>
+    <color name="ficha_value_text">#E0E0E0</color>
+    <color name="ficha_link_text">#FF3B82F6</color>
+    <color name="ficha_disabled_text">#666666</color>
+    <color name="ficha_divider">#333333</color>
+    
+    <!-- Transparent Backgrounds for Icons (Night Tinted) -->
+    <color name="ficha_icon_bg_blue">#001A56DB</color>
+    <color name="ficha_icon_bg_purple">#008B5CF6</color>
+    <color name="ficha_icon_bg_green">#0022C55E</color>
+    <color name="ficha_icon_bg_orange">#00F97316</color>
+    <color name="ficha_icon_blue">#FF3B82F6</color>
+    <color name="ficha_icon_purple">#FF8B5CF6</color>
+    <color name="ficha_icon_green">#FF22C55E</color>
+    <color name="ficha_icon_orange">#FFF97316</color>
+    
+    <color name="ficha_input_border">#333333</color>
+    <color name="ficha_input_bg">#1E1E1E</color>
+    <color name="ficha_input_disabled_bg">#121212</color>
+    <color name="ficha_btn_cancel_bg">#333333</color>
+    <color name="ficha_btn_cancel_text">#E0E0E0</color>
+
+    <!-- Pago Facturas -->
+    <color name="facturas_bg">#121212</color>
+    <color name="factura_card_unselected">#1E1E1E</color>
+    <color name="factura_card_selected">#16213E</color>
+    <color name="factura_card_stroke_selected">#FF3B82F6</color>
+    <color name="factura_icon_bg_blue">#16213E</color>
+    <color name="factura_icon_blue">#FF3B82F6</color>
+    <color name="factura_icon_bg_orange">#3E2723</color>
+    <color name="factura_icon_orange">#FFB74D</color>
+    <color name="factura_bottom_bar_bg">#1E1E1E</color>
+
+    <!-- Pagos - barra inferior y saldo -->
+    <color name="pagos_bottom_bar_bg">#1E1E1E</color>
+    <color name="pagos_saldo_text">#FFCF6679</color>
+
+    <!-- Iconos de método de pago -->
+    <color name="pago_efectivo_icon_bg">#1B5E20</color>
+    <color name="pago_cheque_icon_bg">#16213E</color>
+
+    <!-- Reporte de pago -->
+    <color name="reporte_card_bg">#1E1E1E</color>
+    <color name="reporte_info_bg">#0D1B2A</color>
+    <color name="reporte_table_row_alt">#1A1A1A</color>
+    <color name="reporte_divider_bg">#1A2744</color>
+    <color name="reporte_total_bg">#1A2744</color>
+    <color name="reporte_text_dark">#E0E0E0</color>
+    <color name="reporte_text_blue">#FF3B82F6</color>
+    <color name="reporte_separator_bg">#1E1E1E</color>
+    <color name="reporte_btn_bg">#FF1A56DB</color>
+    <color name="reporte_header_icon_bg">#16213E</color>
+
+    <!-- Perfil -->
+    <color name="perfil_header_bg">#1E1E1E</color>
+
+    <!-- Acciones destructivas -->
+    <color name="action_delete">#FFEF4444</color>
+
+    <!-- Otros -->
+    <color name="divider">#333333</color>
+    <color name="transparent">#00000000</color>
+    <color name="card_stroke">#333333</color>
+</resources>

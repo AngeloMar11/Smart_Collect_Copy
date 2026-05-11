@@ -1,0 +1,18 @@
+# Build
+build/
+app/build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local config
+local.properties
+*.keystore
+*.jks
+
+# Claude/planes locales
+.claude/
+_plans/

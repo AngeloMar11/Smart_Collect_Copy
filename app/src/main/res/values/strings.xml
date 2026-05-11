@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Collection App</string>
+
+    <!-- Login -->
+    <string name="login_title">Grupo Cóndor</string>
+    <string name="login_subtitle">Portal Corporativo</string>
+    <string name="login_user_label">Usuario</string>
+    <string name="login_user_hint">juan.perez@grupocondor.com</string>
+    <string name="login_password_label">Contraseña</string>
+    <string name="login_password_hint">Ingresa tu contraseña</string>
+    <string name="login_forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="login_version">Versión 2.4.1</string>
+    <string name="splash_version">v1.0.2</string>
+    <string name="login_welcome_heading">Bienvenido</string>
+    <string name="login_welcome_subtitle">Ingresa tus credenciales para continuar</string>
+    <string name="login_footer_text">¿Problemas para acceder?</string>
+    <string name="login_footer_link">Contactar Soporte</string>
+    <string name="login_error_empty_user">Ingresa tu usuario</string>
+    <string name="login_error_empty_password">Ingresa tu contraseña</string>
+    <string name="login_error_invalid_credentials">Usuario o contraseña incorrectos</string>
+    <string name="login_success">Inicio de sesión exitoso</string>
+
+    <!-- Dashboard / Header -->
+    <string name="dashboard_company_name">Grupo Cóndor</string>
+    <string name="dashboard_company_slogan">LOGÍSTICA &amp; SERVICIOS</string>
+    <string name="dashboard_section_title">Mis actividades de hoy</string>
+    <!-- Tareas Icon -->
+    <string name="dashboard_tareas_desc">Ver Tareas</string>
+    <string name="placeholder_proximamente">Próximamente disponible...</string>
+
+    <!-- Módulo Pagarés -->
+    <string name="pagares_title">Acuses de pagarés</string>
+    <string name="pagares_buscar_hint">Buscar por nombre o número...</string>
+    <string name="pagares_para">Para</string>
+    <string name="pagares_no_acuse">No. Acuse</string>
+    <string name="pagares_fecha">Fecha</string>
+    <string name="pagares_cantidad">Cantidad</string>
+    <string name="pagares_monto_asignado">Monto asignado</string>
+    <string name="pagares_devolver">Devolver acuse</string>
+    <string name="dashboard_ver_historial">Ver historial</string>
+    <string name="dashboard_profile_desc">Perfil de usuario</string>
+
+    <!-- Dashboard / Resumen Card -->
+    <string name="dashboard_meta_label">META DEL DÍA</string>
+    <string name="dashboard_recaudado_label">RECAUDADO</string>
+    <string name="dashboard_completado_format">%d%% Completado</string>
+    <string name="dashboard_faltan_format">Faltan %s</string>
+
+    <!-- Dashboard / Actividades -->
+    <string name="actividad_estado_pendiente">PENDIENTE</string>
+    <string name="actividad_estado_completado">COMPLETADO</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_tareas">TAREAS</string>
+    <string name="nav_clientes">CLIENTES</string>
+    <string name="nav_cobros">COBROS</string>
+    <string name="nav_impresiones">IMPRESIONES</string>
+    <string name="nav_pagares">PAGARÉS</string>
+
+    <!-- Productos -->
+    <string name="product_list_title">Mis Productos</string>
+    <string name="add_product">Agregar producto</string>
+    <string name="delete_product">Eliminar producto</string>
+    <string name="product_name_hint">Nombre del producto</string>
+    <string name="product_price_hint">Precio</string>
+    <string name="empty_product_list">No hay productos.\nPresiona + para agregar uno.</string>
+
+    <!-- Diálogo -->
+    <string name="dialog_add_title">Agregar Producto</string>
+    <string name="dialog_save">Guardar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_delete_title">Eliminar Producto</string>
+    <string name="dialog_delete_message">¿Estás seguro de que deseas eliminar \"%1$s\"?</string>
+    <string name="dialog_delete_confirm">Eliminar</string>
+
+    <!-- Mensajes -->
+    <string name="product_added">Producto agregado correctamente</string>
+    <string name="product_deleted">Producto eliminado</string>
+    <string name="error_empty_fields">Por favor, completa todos los campos</string>
+    <string name="error_unknown">Error desconocido</string>
+
+    <!-- Clientes (Listado) -->
+    <string name="clientes_search_hint">Buscar clientes por nombre o NIT…</string>
+    <string name="clientes_listado_title">Listado de clientes</string>
+    <string name="clientes_ver_detalles">Ver detalles</string>
+
+    <!-- Ficha del Cliente -->
+    <string name="ficha_cliente_title">Ficha del cliente</string>
+    <string name="ficha_tab_ficha">Ficha</string>
+    <string name="ficha_tab_gestion">Gestión</string>
+    <string name="ficha_btn_particular">Particular</string>
+    <string name="ficha_btn_laboral">Laboral</string>
+    
+    <string name="ficha_label_nombre">NOMBRE</string>
+    <string name="ficha_label_documento">DOCUMENTO</string>
+    <string name="ficha_label_codigo">CÓDIGO</string>
+    <string name="ficha_label_telefono">TELÉFONO</string>
+    <string name="ficha_label_telefono2">TELÉFONO 2</string>
+    <string name="ficha_label_email">EMAIL</string>
+    <string name="ficha_label_direccion">DIRECCIÓN</string>
+    
+    <string name="ficha_no_registrado">No registrado</string>
+    <string name="ficha_datos_cobranza">Datos de cobranza</string>
+    
+    <!-- Ficha Cliente: Laboral -->
+    <string name="ficha_label_empresa">EMPRESA</string>
+    <string name="ficha_label_cargo">CARGO</string>
+    <string name="ficha_label_telefono_oficina">TELÉFONO OFICINA</string>
+    <string name="ficha_label_antiguedad">ANTIGÜEDAD</string>
+    <string name="ficha_label_direccion_laboral">DIRECCIÓN LABORAL</string>
+    
+    <!-- Ficha Cliente: Gestión -->
+    <string name="ficha_label_nombre_cliente">NOMBRE DEL CLIENTE</string>
+    <string name="ficha_label_resultado_visita">RESULTADO DE VISITA</string>
+    <string name="ficha_hint_resultado_visita">Seleccionar resultado</string>
+    <string name="ficha_label_observaciones">OBSERVACIONES</string>
+    <string name="ficha_hint_observaciones">Ingrese detalles de la visita…</string>
+    <string name="ficha_btn_guardar_gestion">Guardar gestión</string>
+    
+    <string-array name="ficha_opciones_resultado">
+        <item>Positivo</item>
+        <item>Negativo</item>
+        <item>Volver a visitar</item>
+    </string-array>
+    
+    <!-- Moneda Dialog -->
+    <string name="moneda_dialog_title">Seleccionar Moneda de Pago</string>
+    <string name="moneda_ars">ARS - Pesos Argentinos</string>
+    <string name="moneda_pen">PEN - Soles</string>
+    <string name="moneda_cop">COP - Pesos Colombianos</string>
+    <string name="moneda_usd">USD - Dólares Estadounidenses</string>
+    <string name="moneda_btn_cancelar">Cancelar</string>
+    <string name="moneda_btn_continuar">Continuar</string>
+
+    <!-- Pago Facturas -->
+    <string name="pago_facturas_title">Pago de facturas</string>
+    <string name="pago_facturas_header">LISTADO DE FACTURAS DE\n%s</string>
+    <string name="pago_facturas_n_factura">Nº Factura</string>
+    <string name="pago_facturas_vencimiento">Vencimiento</string>
+    <string name="pago_facturas_tipo_documento">Tipo de documento</string>
+    <string name="pago_facturas_observaciones">Observaciones</string>
+    <string name="pago_facturas_partida">Partida</string>
+    <string name="pago_facturas_total_pagar">TOTAL A PAGAR (USD)</string>
+    <string name="pago_facturas_btn_editar">Editar</string>
+    
+    <!-- Factura Edición -->
+    <string name="pago_facturas_monto_pagar">MONTO A PAGAR (USD)</string>
+    <string name="pago_facturas_interes_pagar">INTERÉS A PAGAR (USD)</string>
+    <string name="pago_facturas_btn_nota_credito">%% NOTA CRÉDITO</string>
+    <string name="pago_facturas_btn_cancelar">CANCELAR</string>
+    <string name="pago_facturas_btn_guardar">Guardar</string>
+    
+    <!-- Diálogo Nota Crédito -->
+    <string name="pago_facturas_nc_title">Seleccionar %% Nota Crédito</string>
+    <string name="pago_facturas_nc_5">5%%</string>
+    <string name="pago_facturas_nc_10">10%%</string>
+    <string name="pago_facturas_nc_15">15%%</string>
+    <string name="pago_facturas_nc_aceptar">ACEPTAR</string>
+    
+    <!-- Bottom Payment Bar -->
+    <string name="pago_facturas_fixed_total">Total a pagar (USD):</string>
+    <string name="pago_facturas_btn_pagar">Pagar</string>
+
+    <!-- Pagos -->
+    <string name="pagos_title">Pagos</string>
+    <string name="pagos_total_pagar">TOTAL A PAGAR (USD)</string>
+    <string name="pagos_cotizacion_compra">Cotización Compra</string>
+    <string name="pagos_cotizacion_venta">Cotización Venta</string>
+    <string name="pagos_moneda_pago">Moneda de pago</string>
+    <string name="pagos_dolar">Dólar estadounidense</string>
+    
+    <string name="pagos_seleccionar_medio">Seleccionar medio de pago</string>
+    <string name="pagos_medio_efectivo">Efectivo</string>
+    <string name="pagos_medio_cheque">Cheque</string>
+    <string name="pagos_medio_transferencia">Transferencia</string>
+    <string name="pagos_seleccione_placeholder">Seleccione un medio de pago</string>
+    <string name="pagos_no_medio_agregado">No hay ningún medio de pago\nagregado</string>
+    
+    <!-- Pagos Efectivo/Cheques Forms -->
+    <string name="pagos_monto_pagar">Monto a pagar</string>
+    <string name="pagos_btn_agregar">Agregar este pago</string>
+    <string name="pagos_detalles_cheque">Detalles del Cheque</string>
+    
+    <string name="pagos_banco">Banco</string>
+    <string name="pagos_numero_cheque">Número de cheque</string>
+    <string name="pagos_numero_cuenta">Número de cuenta</string>
+    <string name="pagos_librador">Librador</string>
+    <string name="pagos_fecha_emision">Fecha emisión</string>
+    <string name="pagos_fecha_vencimiento">Fecha vencimiento</string>
+
+    <string name="pagos_saldo_restante">Saldo restante:</string>
+    <string name="pagos_btn_confirmar">Confirmar pago</string>
+
+    <!-- Reporte Pago (Recibo) -->
+    <string name="reporte_title">Vista previa de reporte</string>
+    <string name="reporte_condor_title">CONDOR SACI</string>
+    <string name="reporte_condor_subtitle">Representante General de la marca Mercedes Benz en el\nParaguay</string>
+    <string name="reporte_condor_ruc">RUC: 80002514-8</string>
+    <string name="reporte_condor_phone">(021) 569 7000</string>
+    <string name="reporte_condor_address">JB Gorostiaga y Guaranies</string>
+    
+    <string name="reporte_fecha">Fecha</string>
+    <string name="reporte_recibo_nro">Recibo Nro</string>
+    <string name="reporte_tipo_recibo">Tipo Recibo</string>
+    <string name="reporte_badge_original">ORIGINAL</string>
+    
+    <string name="reporte_cliente_nombre">NOMBRE</string>
+    <string name="reporte_cliente_ruc">CI-RUC</string>
+    
+    <string name="reporte_facturas_abonadas">—FACTURAS ABONADAS—</string>
+    <string name="reporte_col_factura">NRO FACTURA</string>
+    <string name="reporte_col_cuota">CUOTA</string>
+    <string name="reporte_col_vto">VTO</string>
+    <string name="reporte_col_importe">IMPORTE</string>
+    
+    <string name="reporte_total_abonar">TOTAL A ABONAR</string>
+    
+    <string name="reporte_detalle_pago">DETALLE DE PAGO</string>
+    <string name="reporte_forma_pago">Forma de Pago</string>
+    <string name="reporte_nro_cheque">NRO CHEQUE</string>
+    
+    <string name="reporte_firma_subtitle">FIRMA DIGITAL DEL COBRADOR</string>
+    <string name="reporte_legal_footer">Este documento es un comprobante de pago válido emitido electrónicamente por Condor SACI. Consérvelo para futuras referencias.</string>
+
+    <!-- Impresiones Modulo -->
+    <string name="impresiones_title">Impresiones</string>
+    <string name="impresiones_que_desea_imprimir">¿Qué desea imprimir?</string>
+    <string name="impresiones_tipo_documento">Tipo de documento</string>
+    <string name="impresiones_seleccione_opcion">Seleccione una opción</string>
+    <string name="impresiones_btn_imprimir">Imprimir</string>
+    <string name="impresiones_resumen_cobranzas">Resumen de cobranzas</string>
+    <string name="impresiones_fecha_gestion">Fecha de gestión</string>
+    <string name="impresiones_btn_imprimir_documento">Imprimir documento</string>
+    
+    <string name="impresiones_opc_resumen">Resumen de cobranza</string>
+    <string name="impresiones_opc_reimpresion">Reimpresión de recibo</string>
+    <string name="impresiones_opc_nota_credito">Nota crédito</string>
+
+    <string name="vp_title">Vista previa de impresión</string>
+    <string name="vp_listado_cobros">LISTADO DE COBROS</string>
+    <string name="vp_grupo_condor">GRUPO CÓNDOR</string>
+    <string name="vp_fecha_emision">FECHA DE EMISIÓN</string>
+    <string name="vp_cobrador">COBRADOR:</string>
+    <string name="vp_resumen_cobros">RESUMEN DE COBROS</string>
+    <string name="vp_cantidad">CANTIDAD</string>
+    <string name="vp_ef_gs">EF. GS</string>
+    <string name="vp_ef_usd">EF. USD</string>
+    <string name="vp_cant_chqs">CANT CHQS</string>
+    <string name="vp_al_dia">AL DIA</string>
+    <string name="vp_dif">DIF</string>
+    <string name="vp_btn_volver">Volver atrás</string>
+
+    <!-- Placeholder -->
+    <string name="dashboard_empty_activities">No hay actividades para hoy</string>
+
+    <!-- Perfil -->
+    <string name="nav_perfil">Perfil</string>
+    <string name="nav_pagares_label">Acuses de Pagarés</string>
+
+    <!-- JMC Cobros -->
+    <string name="nav_jmc_cobros">JMC</string>
+    <string name="jmc_cobros_title">JMC Cobros</string>
+    <string name="jmc_cobros_listado_title">JMC Cobros</string>
+    <string name="jmc_cobros_search_hint">Buscar por nombre o NIT…</string>
+
+    <!-- Perfil — Switch JMC Cobros -->
+    <string name="perfil_switch_jmc_cobros_label">Mostrar JMC Cobros</string>
+    <string name="perfil_switch_jmc_cobros_desc">Mostrar módulo JMC Cobros en la barra de navegación</string>
+</resources>

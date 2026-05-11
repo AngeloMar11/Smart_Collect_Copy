@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/nav_tareas">
+
+    <!-- Dashboard / Tareas (pantalla principal) -->
+    <fragment
+        android:id="@+id/nav_tareas"
+        android:name="com.collection_app.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_tareas"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/nav_clientes"
+        android:name="com.collection_app.ui.clients.ClientsFragment"
+        android:label="@string/nav_clientes"
+        tools:layout="@layout/fragment_clientes">
+        <action
+            android:id="@+id/action_nav_clientes_to_nav_cliente_detalle"
+            app:destination="@id/nav_cliente_detalle" />
+        <action
+            android:id="@+id/action_nav_clientes_to_nav_cobros"
+            app:destination="@id/nav_cobros" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_cliente_detalle"
+        android:name="com.collection_app.ui.clients.detail.ClientDetailFragment"
+        android:label="@string/ficha_cliente_title"
+        tools:layout="@layout/fragment_cliente_detalle">
+        <action
+            android:id="@+id/action_nav_cliente_detalle_to_nav_cobros"
+            app:destination="@id/nav_cobros" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_cobros"
+        android:name="com.collection_app.ui.collections.InvoicePaymentFragment"
+        android:label="@string/nav_cobros"
+        tools:layout="@layout/fragment_pago_facturas">
+        <action
+            android:id="@+id/action_nav_cobros_to_nav_pagos"
+            app:destination="@id/nav_pagos" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_pagos"
+        android:name="com.collection_app.ui.payments.PaymentsFragment"
+        android:label="@string/pagos_title"
+        tools:layout="@layout/fragment_pagos">
+        <action
+            android:id="@+id/action_nav_pagos_to_nav_reporte"
+            app:destination="@id/nav_reporte" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_reporte"
+        android:name="com.collection_app.ui.report.PaymentReportFragment"
+        android:label="@string/reporte_title"
+        tools:layout="@layout/fragment_reporte_pago" />
+
+    <fragment
+        android:id="@+id/nav_impresiones"
+        android:name="com.collection_app.ui.printing.PrintingFragment"
+        android:label="@string/impresiones_title"
+        tools:layout="@layout/fragment_impresiones">
+        <action
+            android:id="@+id/action_nav_impresiones_to_nav_vista_previa"
+            app:destination="@id/nav_vista_previa" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_vista_previa"
+        android:name="com.collection_app.ui.printing.PrintPreviewFragment"
+        android:label="@string/vp_title"
+        tools:layout="@layout/fragment_vista_previa_impresion" />
+
+    <fragment
+        android:id="@+id/nav_pagares"
+        android:name="com.collection_app.ui.promissorynotes.PromissoryNotesFragment"
+        android:label="@string/nav_pagares_label"
+        tools:layout="@layout/fragment_acuses_pagares" />
+
+    <!-- JMC Cobros -->
+    <fragment
+        android:id="@+id/nav_jmc_cobros"
+        android:name="com.collection_app.ui.jmccobros.JMCCobrosFragment"
+        android:label="@string/jmc_cobros_title"
+        tools:layout="@layout/fragment_jmc_cobros">
+        <action
+            android:id="@+id/action_nav_jmc_cobros_to_nav_jmc_cobro_detalle"
+            app:destination="@id/nav_jmc_cobro_detalle" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_jmc_cobro_detalle"
+        android:name="com.collection_app.ui.jmccobros.detail.JMCCobroDetailFragment"
+        android:label="@string/ficha_cliente_title"
+        tools:layout="@layout/fragment_jmc_cobro_detalle">
+        <action
+            android:id="@+id/action_nav_jmc_cobro_detalle_to_nav_cobros"
+            app:destination="@id/nav_cobros" />
+    </fragment>
+
+    <!-- Perfil de Usuario -->
+    <fragment
+        android:id="@+id/nav_perfil"
+        android:name="com.collection_app.ui.profile.UserProfileFragment"
+        android:label="@string/nav_perfil"
+        tools:layout="@layout/fragment_perfil_usuario" />
+
+    <action
+        android:id="@+id/action_global_nav_perfil"
+        app:destination="@id/nav_perfil" />
+
+</navigation>

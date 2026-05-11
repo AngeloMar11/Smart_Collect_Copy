@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo redondeado para el contenedor del ícono del logo -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/login_logo_background" />
+    <corners android:radius="@dimen/login_logo_corner_radius" />
+</shape>

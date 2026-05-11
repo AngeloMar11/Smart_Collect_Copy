@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema base en dark mode: íconos blancos en status bar -->
+    <style name="Theme.CollectionApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Tema Login en dark mode: status bar transparente, íconos blancos -->
+    <style name="Theme.CollectionApp.Login" parent="Theme.CollectionApp">
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Tema Dashboard en dark mode: íconos blancos en status bar -->
+    <style name="Theme.CollectionApp.Dashboard" parent="Theme.CollectionApp">
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>

@@ -1,0 +1,22 @@
+mutation RegisterPayment(
+  $paymentId: uuid!
+  $amount: numeric!
+  $method: String!
+  $paidAt: timestamptz
+) {
+  update_payments_by_pk(
+    pk_columns: { id: $paymentId }
+    _set: {
+      status: "paid"
+      amount: $amount
+      method: $method
+      paidAt: $paidAt
+    }
+  ) {
+    id
+    status
+    amount
+    method
+    paidAt
+  }
+}

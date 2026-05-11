@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp"
+    android:background="@color/ficha_card_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:baselineAligned="false">
+        
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reporte_forma_pago"
+                android:textColor="@color/ficha_label_text"
+                android:textSize="12sp" />
+            <TextView
+                android:id="@+id/tvFormaPago"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Efectivo Gs."
+                android:textColor="@color/ficha_value_text"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reporte_col_importe"
+                android:textColor="@color/ficha_label_text"
+                android:textSize="12sp" />
+            <TextView
+                android:id="@+id/tvMontoPago"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="500,000 PYG"
+                android:textColor="@color/ficha_value_text"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Cheque specific extra info (invisible by default) -->
+    <LinearLayout
+        android:id="@+id/llChequeDetalles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:paddingTop="12dp"
+        android:visibility="gone"
+        android:background="@drawable/bg_line_dashed_top">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reporte_nro_cheque"
+                android:textColor="@color/ficha_label_text"
+                android:textSize="10sp"
+                android:textAllCaps="true" />
+            <TextView
+                android:id="@+id/tvNroCheque"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="99009-76"
+                android:textColor="@color/ficha_value_text"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="end">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FECHA EMISION"
+                android:textColor="@color/ficha_label_text"
+                android:textSize="10sp" />
+            <TextView
+                android:id="@+id/tvFechaEmision"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="29/07/2025"
+                android:textColor="@color/ficha_value_text"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
